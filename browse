@@ -1,0 +1,5 @@
+#!/bin/bash
+# Drive the dedicated browser: ./browse <tool> '<json args>'
+DIR="$(cd "$(dirname "$0")" && pwd)"
+CONNECTOR="${BROWSER_CONNECTOR_HOME:-$DIR/../browser-connector}"
+exec env BROWSER_CONNECTOR_CDP_PORT="${MY_BROWSER_CDP_PORT:-9333}" node "$CONNECTOR/client/call.mjs" "$@"

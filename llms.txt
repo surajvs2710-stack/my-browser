@@ -1,0 +1,5 @@
+# my-browser
+> Wrapper keeping one dedicated persistent Chromium (127.0.0.1:9333) alive for agent use via browser-connector. Author: Suraj Singh.
+
+- README.md: setup and safety; docs/ARCHITECTURE.md: how it fits together
+- profile/ holds cookies/sessions: git-ignored, never publish it.
